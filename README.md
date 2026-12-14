@@ -24,9 +24,13 @@ There are some gifs from Demo:
 
 ### Usage
 **1.Reference the library from your module's build.gradle:**
+
+Download `treeview_lib.aar` from the [releases](https://github.com/bormgruppe/TreeView/releases), put it into your module (e.g. `libs/`) and add it together with its AndroidX dependency:
 ```groovy
-compile 'me.texy.treeview:treeview_lib:1.0.3'
+implementation files('libs/treeview_lib.aar')
+implementation 'androidx.recyclerview:recyclerview:1.2.1'
 ```
+To build the aar yourself, run `./gradlew :treeview_lib:assembleRelease`; the result is in `treeview_lib/build/outputs/aar/`.
 **2.Implement your all level's BaseNodeViewBinder**
 
 Sample：
